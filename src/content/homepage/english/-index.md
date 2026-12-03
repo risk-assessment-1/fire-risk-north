@@ -92,7 +92,7 @@ feature:
 
     - name: "Getting It Wrong vs Getting It Right"
       icon: "FaFileShield"
-      content: "Getting it wrong has consequences: unlimited fines, enforcement or prohibition notices, invalidated insurance and, in serious cases, imprisonment. Getting it right produces a prioritised action plan you can budget against and a record that stands up to an inspection, an insurance renewal or a fire safety audit. A fire safety consultant North West businesses can call on should leave you with that plan in writing."
+      content: "Getting it wrong has consequences: unlimited fines, enforcement or prohibition notices, invalidated insurance and, in serious cases, imprisonment. Getting it right produces a prioritised action plan you can budget against and a record that stands up to an inspection, an insurance renewal or a [fire safety audit](/blog/fire-safety-audit-vs-fire-risk-assessment). A fire safety consultant North West businesses can call on should leave you with that plan in writing."
 
 process:
   enable: true

@@ -154,6 +154,8 @@ A single defective door on an escape route can be the difference between a conta
 - **FD30** — 30 minutes fire resistance. Standard for offices, residential corridors, flat entrance doors, and retail units.
 - **FD60** — 60 minutes fire resistance. Required for high-rise stairwells, plant rooms, kitchens, storage areas, and high fire load zones.
 
+Fire door requirements also form an important part of [HMO fire safety compliance](/blog/hmo-fire-safety-guide-leeds-liverpool), particularly where doors protect shared escape routes.
+
 The required rating for each doorway is determined by the building's fire strategy and fire risk assessment. During a survey, we verify that the correct rating is installed in the correct location.
 
 ### Inspection Frequencies

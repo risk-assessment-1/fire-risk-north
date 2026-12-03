@@ -112,7 +112,7 @@ legislation_timeline:
       description: "Full implementation of the Building Safety Regime for higher-risk buildings, requiring gateway approvals at planning, pre-construction, and completion stages."
     - year: "April 2026"
       title: "Residential PEEPs Regulations"
-      description: "Personal Emergency Evacuation Plans become mandatory for high-rise residential buildings, requiring fire strategies to incorporate person-centred evacuation provisions."
+      description: "[Personal Emergency Evacuation Plans](/blog/april-2026-residential-evacuation-plans) become mandatory for high-rise residential buildings, requiring fire strategies to incorporate person-centred evacuation provisions."
 faq_section:
   enable: true
   heading: "Frequently Asked Questions"
@@ -134,7 +134,7 @@ faq_section:
 
 ## What is a Fire Strategy?
 
-A **fire strategy** is a comprehensive technical document that outlines all fire safety measures for a building project. Unlike fire risk assessments which evaluate existing conditions, fire strategies are proactive planning documents essential for new construction, major refurbishments, and change of use projects.
+A **fire strategy** is a comprehensive technical document that outlines all fire safety measures for a building project. Unlike fire risk assessments which evaluate existing conditions, fire strategies are proactive planning documents essential for new construction, major refurbishments, and change of use projects. For ongoing building compliance, it is also useful to understand the difference between a [fire safety audit and a fire risk assessment](/blog/fire-safety-audit-vs-fire-risk-assessment).
 
 ### Fire Strategy vs Fire Risk Assessment
 

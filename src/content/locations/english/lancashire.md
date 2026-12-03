@@ -268,7 +268,7 @@ We can review both, and we can tell you where the building has drifted from what
 
 ## Fire Safety Management After the Report
 
-The fire risk assessment report is but the start of the work. Someone has to own the actions, book the contractors, keep the records and check the measures still work six months later. On a single site it is usually a facilities manager. Across a portfolio it needs a system.
+The fire risk assessment report is but the start of the work. Someone has to own the actions, book the contractors, keep the records and check the measures still work six months later. On a single site it is usually a facilities manager. Across a portfolio it needs a system. Understanding [what happens after a fire risk assessment](/what-happens-after-a-fire-risk-assessment) helps responsible persons prioritise actions, arrange remedial work and maintain fire safety records.
 
 Our fire safety management Lancashire support covers the review cycle, the fire safety procedures, the record keeping and the prioritisation, so that findings do not sit in a drawer until the next inspection. The fire safety management services Lancashire landlords and agents ask for most often are the scheduled annual review and the pre-inspection audit.
 
@@ -276,7 +276,7 @@ This work sits alongside the assessment itself. Same team, same knowledge of the
 
 ## Coverage and Cost
 
-The starting price is £249 for smaller properties. The figure takes account of size, floors, building type, occupancy and the condition of the existing systems. We quote on the details, not a flat rate, because a rural barn conversion and a town centre office block are not comparable jobs.
+The starting price is £249 for smaller properties. The figure takes account of size, floors, building type, occupancy and the condition of the existing systems. We quote on the details, not a flat rate, because a rural barn conversion and a town centre office block are not comparable jobs. Our [fire risk assessment cost UK guide](/fire-risk-assessment-cost-uk) provides further pricing information.
 
 One contact handles fire safety compliance Lancashire wide, and this matters when a portfolio is across several districts.
 

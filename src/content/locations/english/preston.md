@@ -227,7 +227,7 @@ The Fire Safety Order and the fire safety regulations under it apply to the comm
 
 Those two regimes overlap in ways that catch landlords out. A property can satisfy the council's licensing inspection and still fall short of the fire safety compliance the Fire Safety Order demands. Licensing checks tend to be a snapshot. A fire risk assessment looks at how the building performs when it is full.
 
-There is a practical benefit too. A clear action list lets you plan spending across the year rather than reacting to a tenant complaint, an enforcement letter or a fire safety audit. Fire safety risk assessments Preston landlords commission should draw that line clearly, because passing a licensing visit does not prove the building would perform in a fire.
+There is a practical benefit too. A clear action list lets you plan spending across the year rather than reacting to a tenant complaint, an enforcement letter or a [fire safety audit](/blog/fire-safety-audit-vs-fire-risk-assessment). Fire safety risk assessments Preston landlords commission should draw that line clearly, because passing a licensing visit does not prove the building would perform in a fire.
 
 ## Common Problems in Preston Terraces
 
@@ -253,7 +253,7 @@ We also work to PAS 79 methodology, which gives every building fire risk assessm
 
 ## Cost and What Shapes It
 
-Fire Risk Assessment Preston pricing starts at £249. The variables are predictable. Floor area and the number of storeys. The number of lettable rooms in an HMO. Occupancy. The type and condition of the existing fire precautions. How much fire safety documentation exists and how much needs to be created.
+Fire Risk Assessment Preston pricing starts at £249. Our [fire risk assessment cost guide](/fire-risk-assessment-cost-uk) explains the factors behind different quotes. The variables are predictable. Floor area and the number of storeys. The number of lettable rooms in an HMO. Occupancy. The type and condition of the existing fire precautions. How much fire safety documentation exists and how much needs to be created.
 
 A six-bedroom terrace with a compliant alarm system and documented fire safety procedures is a quick job. A fourteen-bedroom HMO with a mixed alarm system and doors of three different vintages is not. We quote on the details because the details are the job. Our fire risk services Preston wide run from the assessment through to the door and detection work that follows.
 

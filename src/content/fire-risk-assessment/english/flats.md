@@ -26,7 +26,7 @@ compliance_highlight:
       description: "New duties for buildings over 18m (Section 156)"
     - stat: "£14,556"
       description: "Average enforcement fine for fire safety violations"
-  body: '<strong>The regulatory landscape has fundamentally changed.</strong> The Fire Safety Act 2021 clarified that fire risk assessments must now include external walls, balconies, and flat entrance doors. The Building Safety Act 2022 introduced the "Accountable Person" role for higher-risk buildings with stringent documentation requirements under Section 156. From August 2025, all assessments should follow the new BS 9792:2025 standard, and Residential PEEPs become mandatory for high-rise buildings from April 2026. <strong>Fire authorities are actively enforcing—over 10,000 enforcement actions were taken in 2024-2025 alone.</strong> Is your block compliant?'
+  body: '<strong>The regulatory landscape has fundamentally changed.</strong> The Fire Safety Act 2021 clarified that fire risk assessments must now include external walls, balconies, and flat entrance doors. The Building Safety Act 2022 introduced the "Accountable Person" role for higher-risk buildings with stringent documentation requirements under Section 156. From August 2025, all assessments should follow the new BS 9792:2025 standard, and <a href="/blog/april-2026-residential-evacuation-plans">Residential PEEPs become mandatory for high-rise buildings from April 2026</a>. <strong>Fire authorities are actively enforcing—over 10,000 enforcement actions were taken in 2024-2025 alone.</strong> Is your block compliant?'
   cta:
     label: "Get Compliant Now"
     href: "/contact"
@@ -117,7 +117,7 @@ faq_section:
 
 ## Fire Risk Assessment for Flats
 
-Residential flats and apartment blocks require specialist fire risk assessments that address both individual dwelling safety and the fire safety of common areas shared by all residents. Under the Regulatory Reform (Fire Safety) Order 2005, the responsible person for the building must ensure that adequate fire safety measures are in place throughout the communal areas and the building structure.
+Residential flats and apartment blocks require specialist fire risk assessments that address both individual dwelling safety and the fire safety of common areas shared by all residents. Under the Regulatory Reform (Fire Safety) Order 2005, the responsible person for the building must ensure that adequate fire safety measures are in place throughout the communal areas and the building structure. Our guide to [fire risk assessment for landlords](/blog/fire-risk-assessment-for-landlords) explains how these responsibilities apply to different types of rental properties.
 
 ![Fire risk assessor inspecting communal areas in a block of flats](../../../assets/images/fire-risk-assessment/flats/flats-hero-scaled.png "Flats Fire Risk Assessment")
 

@@ -265,7 +265,7 @@ Portfolio clients get one assessor team, one reporting format and a schedule tha
 
 ## Legal Duty and Review Frequency
 
-The Fire Safety Order requires a suitable and sufficient assessment that is kept under review. There is no automatic expiry, but there are clear triggers: a change of use, a refurbishment, a new tenant, a change in occupancy, new equipment or any incident that suggests the arrangements failed.
+The Fire Safety Order requires a suitable and sufficient assessment that is kept under review. There is no automatic expiry, but there are clear triggers: a change of use, a refurbishment, a new tenant, a change in occupancy, new equipment or any incident that suggests the arrangements failed. These changes can leave an existing [fire risk assessment out of date](/what-happens-if-your-fire-risk-assessment-is-out-of-date).
 
 Annual review is sensible for most commercial premises, with fire safety procedures exercised and updated between assessments. More frequent review suits buildings with high turnover or ongoing works.
 
@@ -275,7 +275,7 @@ Fire safety documentation matters throughout. If an inspecting officer asks for 
 
 The report is written for three audiences: the responsible person who has to act on it, the contractor who has to price the work and the inspector who may one day read it.
 
-It sets out the premises and the scope, the hazards and the people exposed, an evaluation of the existing precautions, the significant findings, prioritised actions and review guidance. Photographs are included where they make a point clearer than words, and the structure means a fire safety audit, an insurer visit or an enforcement check finds what it needs quickly.
+It sets out the premises and the scope, the hazards and the people exposed, an evaluation of the existing precautions, the significant findings, prioritised actions and review guidance. Photographs are included where they make a point clearer than words, and the structure means a [fire safety audit](/blog/fire-safety-audit-vs-fire-risk-assessment), an insurer visit or an enforcement check finds what it needs quickly.
 
 What it does not do is hide behind jargon. A recommendation nobody understands is a recommendation nobody implements.
 

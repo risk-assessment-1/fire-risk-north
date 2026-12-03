@@ -257,11 +257,11 @@ Every property fire risk assessment starts with a fire risk assessment survey an
 
 A report will cover premises details and scope of the assessment, hazards and people at risk, the evaluation of the existing precautions, the significant findings, recommendations with priority where applicable and guidance on review.
 
-For landlords, business owners and property managers, the document is a reference, a record for insurers and a planning tool for meetings with licensing or enforcing authorities, as well as for any future fire safety audit. It is the prioritised plan you can cost and schedule, rather than a list of warnings.
+For landlords, business owners and property managers, the document is a reference, a record for insurers and a planning tool for meetings with licensing or enforcing authorities, as well as for any future [fire safety audit](/blog/fire-safety-audit-vs-fire-risk-assessment). It is the prioritised plan you can cost and schedule, rather than a list of warnings.
 
 ## Fire Risk Assessment Blackpool Cost
 
-The Fire Risk Assessment Blackpool cost is based on the property and the scope of assessment required. Assessments start from £249 for smaller properties.
+The Fire Risk Assessment Blackpool cost is based on the property and the scope of assessment required. Assessments start from £249 for smaller properties. Our [fire risk assessment cost UK guide](/fire-risk-assessment-cost-uk) explains the factors that can influence assessment pricing.
 
 There are several factors that affect the price.
 
@@ -272,8 +272,8 @@ There are several factors that affect the price.
 - The layout and systems as complex buildings and specialist installations take more time
 - The documentation as the extent of the reporting affects the work
 
-When comparing quotes for your assessment, be aware that the scope of the inspection and the competence of the assessor will influence the cost. So will the quality of the report and the relevance of the recommendations. An assessment that fails to address your issues means rework, and that adds to the cost.
+When comparing quotes for your assessment, be aware that the scope of the inspection and the competence of the assessor will influence the cost. So will the quality of the report and the relevance of the recommendations. An assessment that fails to address your issues means rework, and that adds to the cost. Understanding [what qualifications a fire risk assessor should have](/what-qualifications-should-a-fire-risk-assessor-have) can help you choose a competent professional.
 
-Looking for a fire risk assessor in Blackpool? Send the property details and we will confirm availability without a long lead time. The same team acts as a fire risk company Blackpool businesses call on for a straight answer, and as a fire risk consultant Blackpool property managers use to review an existing report and confirm its continuing validity. For year-round fire safety compliance, fire risk services Blackpool wide run from the assessment through to the door, detection and lighting work it recommends.
+Looking for a fire risk assessor in Blackpool? Send the property details and we will confirm availability without a long lead time. The same team acts as a fire risk company Blackpool businesses call on for a straight answer, and as a fire risk consultant Blackpool property managers use to review an existing report and confirm its continuing validity. Understanding [what happens if your fire risk assessment is out of date](/what-happens-if-your-fire-risk-assessment-is-out-of-date) can help property managers identify when a review is needed. For year-round fire safety compliance, fire risk services Blackpool wide run from the assessment through to the door, detection and lighting work it recommends.
 
 For the regional view, our [Fire Risk Assessment North West](/) service covers the wider picture, and [Fire Risk Assessment Lancashire](/fire-risk-assessments-lancashire) sets out how the county work fits alongside it.

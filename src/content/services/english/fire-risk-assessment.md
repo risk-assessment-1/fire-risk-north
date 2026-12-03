@@ -174,7 +174,7 @@ A comprehensive fire risk assessment examines:
 - Written fire risk assessment required for all premises with 2+ domestic units (Building Safety Act 2022)
 - Quarterly fire door checks in buildings over 11 metres
 - External wall assessments for high-rise buildings
-- Personal Emergency Evacuation Plans (PEEPs) for residents who need assistance (from April 2026)
+- [Personal Emergency Evacuation Plans (PEEPs)](/blog/april-2026-residential-evacuation-plans) for residents who need assistance (from April 2026)
 - Assessor competency requirements under BS 8674:2025
 
 ### Types of Fire Risk Assessment

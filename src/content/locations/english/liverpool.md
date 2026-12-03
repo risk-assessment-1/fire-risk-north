@@ -256,13 +256,13 @@ Merseyside Fire and Rescue Service enforces the Fire Safety Order locally. Where
 
 The fire risk assessment report records the premises, the scope of the assessment, the hazards identified and the people at risk, forming the core of your fire safety documentation. It evaluates the existing precautions, sets out significant findings and gives recommendations with a sense of priority.
 
-You also get review guidance — useful for insurers, licensing visits and any future fire safety audit. Buildings change, and an assessment written for last year's layout becomes misleading after a refurbishment. Knowing when to revisit it prevents that.
+You also get review guidance — useful for insurers, licensing visits and any future [fire safety audit](/blog/fire-safety-audit-vs-fire-risk-assessment). Buildings change, and an assessment written for last year's layout becomes misleading after a refurbishment. Knowing when to revisit it prevents that.
 
 Reports are written so that a fire officer, an insurer or a leaseholder can follow the reasoning. Jargon gets explained. Photographs are used where a picture saves a paragraph.
 
 ## Fire Risk Assessment Liverpool Cost
 
-Pricing starts from £249 for smaller properties. Beyond that, four things tend to drive the number. The size and layout of the building. The number of floors and separate units. The occupancy and who lives or works there. The condition and complexity of the existing fire safety systems.
+Pricing starts from £249 for smaller properties. Beyond that, four things tend to drive the number. Our [fire risk assessment cost guide](/fire-risk-assessment-cost-uk) explains how building size, property type and assessment complexity can affect the overall price. The size and layout of the building. The number of floors and separate units. The occupancy and who lives or works there. The condition and complexity of the existing fire safety systems.
 
 A single commercial unit is a different job from a 60-flat block with a basement car park. We would rather quote accurately after hearing about the building than give a number we then have to revise.
 

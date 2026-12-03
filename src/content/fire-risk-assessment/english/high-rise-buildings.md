@@ -117,7 +117,7 @@ High-rise buildings over 18 metres present unique fire safety challenges that re
 
 ## Serving High-Rise Buildings Across the UK
 
-We work with building owners, freeholders, managing agents, and Accountable Persons responsible for all types of high-rise buildings:
+We work with building owners, freeholders, managing agents, and Accountable Persons responsible for all types of high-rise buildings across the UK. Our [Fire Risk Assessment North West](/) service also supports high-rise properties requiring specialist fire safety assessments and ongoing compliance advice:
 
 - **Residential towers** — purpose-built blocks of flats
 - **Mixed-use high-rise** — commercial units below residential
