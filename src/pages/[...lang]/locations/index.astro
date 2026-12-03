@@ -3,7 +3,7 @@ import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { getLangFromUrl, supportedLang } from "@/lib/utils/languageParser";
 import PageHeader from "@/partials/PageHeader.astro";
-import { markdownify } from "@/lib/utils/textConverter";
+import { markdownify, titleify } from "@/lib/utils/textConverter";
 import { locationPath } from "@/lib/utils/locationUrl";
 import manchesterImage from "@/assets/images/locations/manchester.jpg";
 
@@ -70,7 +70,7 @@ const locations = await getSinglePage("locations", lang as string);
                     >
                       Read More
                       <span class="sr-only">
-                        about ${markdownify(slug || "")}
+                        about fire risk assessments in {titleify(slug || "")}
                       </span>
                     </a>
                   </div>

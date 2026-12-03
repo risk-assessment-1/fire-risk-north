@@ -86,12 +86,9 @@ const sortedServices = [...services].sort((a, b) => {
                       set:html={markdownify(service.data.title)}
                     />
                   </h3>
-                  {service?.body && (
-                    <p
-                      class="mt-2 mb-4 line-clamp-2"
-                      set:html={plainify(service?.body)}
-                    />
-                  )}
+                  <p class="mt-2 mb-4 line-clamp-2">
+                    {service.data.description}
+                  </p>
                   <a
                     href={slugSelector(`/${service.id}`, lang)}
                     class="pl-0! btn btn-arrow"
