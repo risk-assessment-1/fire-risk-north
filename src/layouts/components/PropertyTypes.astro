@@ -49,11 +49,11 @@ const iconMap: Record<string, any> = {
 >
   <div class="container">
     <div class="text-center mb-12">
-      <h3
+      <h2
         class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-darkmode-text-dark tracking-tight"
       >
         {data.heading}
-      </h3>
+      </h2>
       {
         data.subtitle && (
           <p class="mt-4 text-lg text-slate-600 dark:text-darkmode-text max-w-3xl mx-auto leading-relaxed">
@@ -81,9 +81,9 @@ const iconMap: Record<string, any> = {
                   <IconComponent width={24} height={24} />
                 </div>
               )}
-              <p class="text-base font-bold text-slate-900 dark:text-darkmode-text-dark mb-1 group-hover:text-orange-700 dark:group-hover:text-orange-400 transition-colors">
+              <h3 class="font-primary normal-case leading-6 text-base font-bold text-slate-900 dark:text-darkmode-text-dark mb-1 group-hover:text-orange-700 dark:group-hover:text-orange-400 transition-colors">
                 {type.title}
-              </p>
+              </h3>
               <p class="text-slate-500 dark:text-darkmode-text text-sm leading-relaxed">
                 {type.description}
               </p>

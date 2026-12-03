@@ -21,14 +21,14 @@ const { funfacts } = Astro.props;
                   className="text-6xl me-3 text-red-500 dark:text-darkmode-primary"
                 />
                 <div>
-                  <h3 class="h1 text-white mb-0">
+                  <p class="h1 text-white mb-0 font-secondary font-medium uppercase leading-tight">
                     <Counter
                       client:visible
                       count={fact.count}
                       duration={2}
                       suffix="+"
                     />
-                  </h3>
+                  </p>
                   <span class="text-white" set:html={markdownify(fact.name)} />
                 </div>
               </div>

@@ -27,11 +27,11 @@ const gridClass = isTwoColumn
 >
   <div class="container">
     <div class="text-center mb-12">
-      <h3
+      <h2
         class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-darkmode-text-dark tracking-tight"
       >
         {data.heading}
-      </h3>
+      </h2>
       {
         data.description && (
           <p class="mt-4 text-lg text-slate-600 dark:text-darkmode-text max-w-3xl mx-auto leading-relaxed">
@@ -58,9 +58,9 @@ const gridClass = isTwoColumn
                 !isTwoColumn && "lg:col-span-2",
               ]}
             >
-              <p class="text-lg font-bold text-slate-900 dark:text-darkmode-text-dark mb-2">
+              <h3 class="font-primary normal-case leading-7 text-lg font-bold text-slate-900 dark:text-darkmode-text-dark mb-2">
                 {region.title}
-              </p>
+              </h3>
               <p class="text-slate-600 dark:text-darkmode-text text-sm leading-relaxed">
                 {region.areas}
               </p>
