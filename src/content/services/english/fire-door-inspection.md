@@ -1,14 +1,14 @@
 ---
-title: "Fire Door Inspection"
-meta_title: "Fire Door Inspection Services - Risk Assessment North"
-description: "Professional fire door inspections by BM Trada Q-Mark certified surveyors in accordance with BS 8214 and Regulation 10 requirements."
+title: "Fire Door Inspection & Surveying"
+meta_title: "Fire Door Inspection & Surveying Services | Risk Assessment North"
+description: "Regulation 10 fire door inspections by BM Trada Q-Mark certified surveyors. Quarterly and annual compliance checks to BS 8214 with photographic pass/advisory/fail reports."
 image: "../../../assets/images/services/fire-door-inspection.jpg"
 draft: false
 icon: "FaDoorOpen"
 hero:
   enable: true
-  subtitle: "BM Trada Q-Mark Certified"
-  description: "BM Trada Q-Mark certified fire door inspections in accordance with BS 8214. Full photographic reporting with prioritised remedial recommendations."
+  subtitle: "Regulation 10 Inspection"
+  description: "Periodic Regulation 10 fire door inspections and detailed condition surveys with calibrated gap checks, pass/advisory/fail grading and photographic evidence."
   badges:
     - label: "BM Trada Q-Mark"
     - label: "Regulation 10 Compliant"
@@ -129,13 +129,15 @@ faq_section:
       answer: "Fire doors should be inspected by a person with demonstrable competence. Industry-recognised certifications include BM Trada Q-Mark, FDIS (Fire Door Inspection Scheme), and IFC certification. Our surveyors hold BM Trada Q-Mark certification for fire door installation and maintenance."
     - question: "What happens if a fire door fails inspection?"
       answer: "A fire door that fails inspection must be repaired or replaced before it can be considered compliant. Missing intumescent strips, excessive gaps, or a non-functioning closer are common failures that can often be remediated on site. Structural damage or incorrect fire rating typically requires full replacement."
+    - question: "Do you provide a survey report and remediation specification?"
+      answer: "Yes. Every inspection includes a photographic report with pass/advisory/fail grading. Where a full condition survey is required, the report adds door-by-door defect records, a prioritised remediation specification and a compliance certificate confirming the scope and outcome."
     - question: "How much does a fire door inspection cost?"
       answer: "Fire door inspections cost between £15 and £25 per door for batch inspections of 20+ doors. A small building with up to 20 fire doors typically costs £300 to £500 for a full survey. We provide free, no-obligation quotes for all properties."
 ---
 
 ## What is a Fire Door Inspection?
 
-A **fire door inspection** is a systematic inspection of every fire door in a building to confirm it will perform as rated during a fire. An FD30-rated door must hold back fire and smoke for 30 minutes. An FD60-rated door must hold for 60 minutes. The inspection checks whether each door can still deliver that protection.
+A **fire door inspection** is the routine check that confirms every fire door still performs as it was tested to. It is the recurring compliance task under Regulation 10: measuring gaps, testing closers and hinges, checking seals and certification, and grading each door pass, advisory or fail.
 
 Under **Regulation 10 of the Fire Safety (England) Regulations 2022**, building owners and managers of residential buildings with storeys 11 metres or above must carry out regular checks of all fire doors in common parts. The **Regulatory Reform (Fire Safety) Order 2005** already places a broader duty on responsible persons to maintain fire safety measures in non-domestic and residential common areas.
 
@@ -153,12 +155,17 @@ Every fire door inspection we carry out follows **BS 8214** and covers the full 
 
 Each door receives a **pass, advisory, or fail** grading. You receive a full photographic report with prioritised remedial actions.
 
-### FD30 vs FD60 Fire Door Ratings
+### Survey Report and Remediation Specification
 
-- **FD30** — 30-minute fire resistance. Standard fire doors found in most commercial buildings, offices, residential common areas, and flat entrance doors.
-- **FD60** — 60-minute fire resistance. Required in higher-risk locations: high-rise stairwells, plant rooms, kitchens, and areas with higher fire load.
+Where a building needs more than a periodic check, the same visit can cover a full condition survey. Every door is recorded with its location reference, defect type and grading, and the report groups defects by priority so remedial work can be instructed in the right order. This provides the photographic evidence needed for your fire safety file and a clear specification for contractors.
 
-The required rating for each doorway is determined by the building's fire strategy and fire risk assessment.
+Where a door's rating cannot be verified, we identify what replacement or certification is required. A compliance certificate confirming the scope and outcome is issued on completion.
+
+### Checking Fire Door Ratings on Site
+
+During an inspection we confirm the door carries evidence of its rating — a certification label, plug or intumescent disc — and that the fitted rating matches the doorway's fire strategy. FD30 doors are rated for 30 minutes and FD60 for 60; an existing door cannot be upgraded by changing hardware alone.
+
+If defects or complex remediation are identified, we can expand the visit into a detailed condition survey and remediation specification.
 
 ### When You Need a Fire Door Inspection
 

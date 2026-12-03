@@ -13,11 +13,7 @@
         },
         { "name": "Fire Strategy", "url": "/services/fire-strategy" },
         {
-          "name": "Fire Door Surveying",
-          "url": "/services/fire-door-surveying"
-        },
-        {
-          "name": "Fire Door Inspection",
+          "name": "Fire Door Inspection & Surveying",
           "url": "/services/fire-door-inspection"
         },
         { "name": "Fire Alarm Testing", "url": "/services/fire-alarm-testing" },

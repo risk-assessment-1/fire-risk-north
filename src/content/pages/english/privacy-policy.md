@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
-meta_title: ""
-description: "How Risk Assessment North collects, uses and protects your personal data, and your rights under UK GDPR and the Data Protection Act 2018."
+meta_title: "Privacy Policy | Risk Assessment North"
+description: "Read the Risk Assessment North privacy policy to understand how we collect, use, store and protect your personal information when you use our website."
 image: ""
 draft: false
 ---

@@ -644,37 +644,6 @@
         "factors_note": "Final cost depends on building access, door locations (e.g. risers, plant rooms), and whether you need a combined survey covering both fire doors and passive fire protection."
       }
     },
-    "fire-door-surveying": {
-      "hero_price": "From £15/door",
-      "costs": {
-        "enable": true,
-        "heading": "Fire Door Survey Costs",
-        "description": "Pricing is based on the number of doors and the complexity of the building.",
-        "rows": [
-          {
-            "property_type": "Small Building",
-            "description": "Up to 20 fire doors",
-            "price": "£300 – £500"
-          },
-          {
-            "property_type": "Medium Building",
-            "description": "20 to 50 fire doors",
-            "price": "£500 – £1,000"
-          },
-          {
-            "property_type": "Large Building",
-            "description": "50+ fire doors, complex layout",
-            "price": "Custom quote"
-          },
-          {
-            "property_type": "Per Door (Batch)",
-            "description": "20+ doors batch survey",
-            "price": "£15 – £25/door"
-          }
-        ],
-        "factors_note": "Final cost depends on building access, door locations (e.g. risers, plant rooms), and whether you need a combined survey covering both fire doors and passive fire protection."
-      }
-    },
     "fire-strategy": {
       "hero_price": "From £2,500",
       "costs": {

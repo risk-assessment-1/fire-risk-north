@@ -62,6 +62,42 @@ const lang = getLangFromUrl(Astro.url);
           Lancaster, Blackburn, Bolton, Burnley and the wider Lancashire mill
           towns, along with Cheshire and Cumbria by arrangement.
         </p>
+        <p>
+          We also assess specific building types across the region, including{
+            " "
+          }
+          <a
+            href={slugSelector("/services/fire-risk-assessment/flats", lang)}
+            class="text-primary dark:text-darkmode-primary hover:underline"
+          >
+            flats and apartment blocks
+          </a>
+          ,{" "}
+          <a
+            href={slugSelector(
+              "/services/fire-risk-assessment/high-rise-buildings",
+              lang,
+            )}
+            class="text-primary dark:text-darkmode-primary hover:underline"
+          >
+            high-rise buildings
+          </a>
+          ,{" "}
+          <a
+            href={slugSelector("/services/fire-risk-assessment/hmo", lang)}
+            class="text-primary dark:text-darkmode-primary hover:underline"
+          >
+            HMOs
+          </a>{" "}
+          and{" "}
+          <a
+            href={slugSelector("/services/fire-risk-assessment/offices", lang)}
+            class="text-primary dark:text-darkmode-primary hover:underline"
+          >
+            offices
+          </a>
+          .
+        </p>
         {
           otherLocations.length > 0 && (
             <p>
@@ -114,10 +150,7 @@ const lang = getLangFromUrl(Astro.url);
                     href={slugSelector(locationPath(slug || ""), lang)}
                     class="pl-0 btn btn-arrow"
                   >
-                    Read More{" "}
-                    <span class="sr-only">
-                      about fire risk assessments in {titleify(slug || "")}
-                    </span>
+                    Fire risk assessments in {titleify(slug || "")}
                   </a>
                 </div>
               </div>

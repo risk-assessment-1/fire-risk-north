@@ -1,7 +1,7 @@
 ---
 title: "About Us"
-meta_title: "About"
-description: "We are a team of dedicated professionals committed to delivering high-quality services to our clients."
+meta_title: "Risk Assessment North | Your Trusted Risk Assessors"
+description: "Learn more about Risk Assessment North, providing professional fire risk assessments and fire safety services to businesses and property owners across the North West."
 image: ""
 draft: false
 

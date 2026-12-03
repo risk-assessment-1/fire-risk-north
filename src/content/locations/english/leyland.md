@@ -104,14 +104,10 @@ services_grid:
       description: Detailed fire strategy documents for complex buildings and new developments.
       icon: clipboard-list
       href: /services/fire-strategy
-    - title: Fire Door Inspection
-      description: Quarterly and annual fire door inspections meeting current regulations.
+    - title: Fire Door Inspection & Surveying
+      description: Quarterly and annual inspections plus detailed condition surveys, reports and remediation specifications.
       icon: door-open
       href: /services/fire-door-inspection
-    - title: Fire Door Surveying
-      description: Comprehensive fire door surveys for new installations and remediation.
-      icon: door-open
-      href: /services/fire-door-surveying
     - title: Fire Alarm Testing
       description: Regular testing and maintenance of fire alarm systems to BS 5839 standards.
       icon: shield-check

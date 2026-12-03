@@ -107,14 +107,10 @@ services_grid:
       description: Detailed fire strategy documents for complex buildings and new developments.
       icon: clipboard-list
       href: /services/fire-strategy
-    - title: Fire Door Inspection
-      description: Quarterly and annual fire door inspections meeting current regulations.
+    - title: Fire Door Inspection & Surveying
+      description: Quarterly and annual inspections plus detailed condition surveys, reports and remediation specifications.
       icon: door-open
       href: /services/fire-door-inspection
-    - title: Fire Door Surveying
-      description: Comprehensive fire door surveys for new installations and remediation.
-      icon: door-open
-      href: /services/fire-door-surveying
     - title: Fire Alarm Testing
       description: Regular testing and maintenance of fire alarm systems to BS 5839 standards.
       icon: shield-check
@@ -308,7 +304,7 @@ Choosing a suitable fire risk company in Bolton is an important decision for any
 
 We provide detailed reports that explain identified issues and recommend appropriate actions. A written report may be available within 24 hours on request, helping customers who require a quicker turnaround. Our assessments reflect the varied types of commercial, industrial and residential properties found throughout Bolton. We offer ongoing support and assessment reviews to help property managers understand and address identified fire safety concerns. If you are looking for a fire risk consultant in Bolton, contact Risk Assessment North to discuss your property and assessment requirements.
 
-Our fire risk assessments in Bolton examine fire alarm systems, [emergency lighting](/services/emergency-light-testing), extinguishers, fire doors, escape routes and emergency exits to identify potential hazards and compliance issues. We also review fire safety equipment, maintenance records and evacuation procedures. Where additional checks are required, a professional [fire door survey](/services/fire-door-surveying) can identify defects and recommend improvements to help protect occupants and maintain safer premises.
+Our fire risk assessments in Bolton examine fire alarm systems, [emergency lighting](/services/emergency-light-testing), extinguishers, fire doors, escape routes and emergency exits to identify potential hazards and compliance issues. We also review fire safety equipment, maintenance records and evacuation procedures. Where additional checks are required, a professional [fire door survey](/services/fire-door-inspection) can identify defects and recommend improvements to help protect occupants and maintain safer premises.
 
 ## Why Local Bolton Knowledge Matters
 
