@@ -86,6 +86,7 @@
     { "name": "Services", "url": "/services" },
     { "name": "Locations", "url": "/locations" },
     { "name": "Blog", "url": "/blog" },
+    { "name": "Insights", "url": "/insights" },
     { "name": "Contact Us", "url": "/contact" },
     { "name": "Privacy Policy", "url": "/privacy-policy" },
     { "name": "Terms of Service", "url": "/terms" }

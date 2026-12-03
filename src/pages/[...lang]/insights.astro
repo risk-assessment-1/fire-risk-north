@@ -1,0 +1,100 @@
+---
+import Base from "@/layouts/Base.astro";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import {
+  getLangFromUrl,
+  slugSelector,
+  supportedLang,
+} from "@/lib/utils/languageParser";
+import PageHeader from "@/partials/PageHeader.astro";
+import { plainify } from "@/lib/utils/textConverter";
+
+export function getStaticPaths() {
+  const paths = supportedLang.map((lang) => ({
+    params: { lang: lang || undefined },
+  }));
+  return paths;
+}
+
+const clusterSlugs = [
+  "fire-risk-assessment-cost-uk",
+  "what-happens-if-business-has-no-fire-risk-assessment",
+  "what-qualifications-should-a-fire-risk-assessor-have",
+  "who-can-carry-out-a-fire-risk-assessment",
+  "what-happens-during-a-fire-risk-assessment",
+  "what-happens-after-a-fire-risk-assessment",
+  "how-often-is-a-commercial-fire-alarm-tested-serviced",
+  "how-often-fire-extinguishers-need-servicing",
+  "questions-to-ask-before-hiring-fire-safety-company",
+  "what-happens-if-your-fire-risk-assessment-is-out-of-date",
+];
+
+const { lang } = Astro.params;
+const pages = await getSinglePage("pages", lang as string);
+
+const clusters = clusterSlugs.flatMap((slug) => {
+  const page = pages.find((entry) => entry.id.split("/").pop() === slug);
+  return page ? [page] : [];
+});
+
+const title = "Insights";
+const description =
+  "Practical guidance on fire risk assessments, fire safety compliance and protecting your premises, written by the Risk Assessment North team.";
+
+const langCode = getLangFromUrl(Astro.url);
+---
+
+<Base
+  title={title}
+  meta_title="Fire Safety Insights | Risk Assessment North"
+  description={description}
+  image={clusters[0]?.data.image}
+>
+  <PageHeader title={title} />
+  <section class="section">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <p class="mb-12 text-center text-lg">{description}</p>
+          <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {
+              clusters.map((cluster) => {
+                const slug = cluster.id.split("/").pop();
+                const { title, description, image, image_alt } = cluster.data;
+                return (
+                  <article class="card flex h-full flex-col">
+                    <a href={slugSelector(`/${slug}`, langCode)}>
+                      <img
+                        class="aspect-[16/9] w-full object-cover"
+                        src={image}
+                        alt={image_alt ?? title}
+                        width="1600"
+                        height="900"
+                        loading="lazy"
+                      />
+                    </a>
+                    <div class="card-body flex flex-1 flex-col">
+                      <h2 class="card-title">
+                        <a href={slugSelector(`/${slug}`, langCode)}>{title}</a>
+                      </h2>
+                      <span class="section-title-border" />
+                      <p class="card-text flex-1">
+                        {plainify(description ?? "")}
+                      </p>
+                      <a
+                        class="btn btn-outline-primary mt-4 self-start"
+                        href={slugSelector(`/${slug}`, langCode)}
+                      >
+                        Read more
+                      </a>
+                    </div>
+                  </article>
+                );
+              })
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
