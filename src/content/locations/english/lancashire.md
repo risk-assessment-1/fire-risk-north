@@ -282,4 +282,6 @@ One contact handles fire safety compliance Lancashire wide, and this matters whe
 
 Anyone looking for fire safety consultants Lancashire wide can keep one team across sites rather than briefing a different firm in each district.
 
-For the regional picture, see our [Risk Assessment North](/) page. This sets out how the county work fits into the wider service. Local work in the centre of the county sits with [Fire Risk Assessment Preston](/fire-risk-assessments-preston), and the coast is covered by [Fire Risk Assessment Blackpool](/fire-risk-assessments-blackpool).
+Risk Assessment North supports local property owners with Fire Risk Assessments in Lancashire, from a single shop to a portfolio spread across several districts. Looking for a Fire Risk Assessor in Lancashire? The work is handled by qualified fire safety consultants in Lancashire who can review the building, record the findings and explain what needs to change. For ongoing support, the team also provides professional Fire Safety Management Services in Lancashire. One team covers the county.
+
+For the regional picture, see our [Business Fire Safety Compliance North West](/) page. This sets out how the county work fits into the wider service. Local work in the centre of the county sits with [Fire Risk Assessment Preston](/fire-risk-assessments-preston), and the coast is covered by [Fire Risk Assessment Blackpool](/fire-risk-assessments-blackpool).

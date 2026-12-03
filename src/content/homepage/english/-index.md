@@ -41,7 +41,7 @@ banner_feature:
   feature_item:
     - name: "UKAS Accredited"
       icon: "FaShieldHalved"
-      content: "An accredited fire risk assessment company that property owners in the North can check against the UK accreditation framework."
+      content: "An Accredited Fire Risk Assessment Company North West property owners can check against the UK accreditation framework."
 
     - name: "PAS 79 Compliant"
       icon: "FaFileShield"
@@ -84,15 +84,15 @@ feature:
   feature_item:
     - name: "Enforced by Five Fire and Rescue Services"
       icon: "FaShieldHalved"
-      content: "Business fire safety compliance North West wide is enforced by five fire and rescue services, from Greater Manchester and Merseyside through Lancashire, Cumbria and Cheshire, and enforcement activity has tightened in recent years."
+      content: "Business fire safety compliance North West wide is enforced by five fire and rescue services, from Greater Manchester and Merseyside through Lancashire, Cumbria and Cheshire, and enforcement activity has tightened in recent years. Fire safety management North West employers rely on has to keep pace with that."
 
     - name: "A Region of Distinct Fire Risks"
       icon: "FaBuilding"
-      content: "The region's building stock makes that duty real rather than theoretical. Converted mills, high-rise residential towers, coastal hotels, terraced HMOs around the universities and vast out-of-town warehouses all carry distinct fire risks. A commercial fire risk assessment for a Trafford Park distribution hub looks nothing like one for a Blackpool guest house, even though the legal duty is the same."
+      content: "The region's building stock makes that duty real rather than theoretical. Converted mills, high-rise residential towers, coastal hotels, terraced HMOs around the universities and vast out-of-town warehouses all carry distinct fire risks. A commercial fire risk assessment for a Trafford Park distribution hub looks nothing like one for a Blackpool guest house, even though the legal duty is the same. Fire risk services North West wide cover both. Choosing a Fire Risk Assessment Company North West wide is easier when the assessor understands the building as well as the regulations."
 
     - name: "Getting It Wrong vs Getting It Right"
       icon: "FaFileShield"
-      content: "Getting it wrong has consequences: unlimited fines, enforcement or prohibition notices, invalidated insurance and, in serious cases, imprisonment. Getting it right produces a prioritised action plan you can budget against and a record that stands up to an inspection, an insurance renewal or a fire safety audit."
+      content: "Getting it wrong has consequences: unlimited fines, enforcement or prohibition notices, invalidated insurance and, in serious cases, imprisonment. Getting it right produces a prioritised action plan you can budget against and a record that stands up to an inspection, an insurance renewal or a fire safety audit. A fire safety consultant North West businesses can call on should leave you with that plan in writing."
 
 process:
   enable: true
@@ -147,3 +147,37 @@ faq_section:
     - question: Do you provide other fire safety services?
       answer: Beyond the assessment we cover fire alarm testing, emergency light testing, fire door inspection and surveying, fire extinguisher servicing and fire strategy work, so one team can keep a building compliant end to end.
 ---
+
+## Fire Risk Assessments for Different Premises Types in North West
+
+Fire risk is not the same in every building. A serviced office in Manchester city centre and a 40-bedroom hotel on the Fylde coast need different questions, different escape planning and different levels of detail in the report. We assess all of them, and the method adapts to the property.
+
+That covers offices, shops, restaurants, warehouses, care homes, schools, HMOs, blocks of flats and mixed-use buildings where a shop sits under flats. Scope follows the building. For landlords, the common parts matter as much as the flats themselves. For employers, the assessment has to reflect how the building is actually used, including shift patterns, contractors and storage that appears and disappears.
+
+## Why Local North West Knowledge Matters
+
+The region is covered by five fire and rescue services. Greater Manchester, Merseyside, Lancashire, Cumbria and Cheshire all inspect to the same legal framework, but local enforcement priorities differ, and so does the building stock. Knowing the difference between a mill conversion in Burnley and a new-build tower in Salford helps an assessor ask better questions on site.
+
+Local knowledge also cuts travel and delay. A team that works across the region can usually fit an urgent visit around an enforcement notice or a licence deadline without passing the job to a subcontractor.
+
+## What's included in Our Fire Risk Assessment?
+
+The assessor walks the building and records what is there. That includes ignition sources and combustible storage, escape routes, fire doors, compartmentation, alarms and detection, emergency lighting, extinguishers, signage and the arrangements for people who need help to evacuate.
+
+Records get checked where they exist, including maintenance logs, test certificates and any previous assessment. The report then evaluates whether the measures are proportionate to the risk. It is a judgement about whether the building would protect the people inside, and what has to change if it would not.
+
+## What You Receive in Your Fire Risk Assessment Report
+
+You get a written report that sets out the premises and scope, the hazards and people at risk, the existing precautions, the significant findings and prioritised recommendations. Each action is written so a contractor can price it and the responsible person can schedule it.
+
+Reports are delivered within 24 hours on request. Photographs are included where they explain a finding faster than a paragraph, and the language stays plain enough for a leaseholder, insurer or inspecting officer to follow.
+
+## Why Choose Risk Assessment North for Your Fire Risk Assessment?
+
+Risk Assessment North works to PAS 79 methodology with BAFE SP205 registered assessors. The company has completed more than 512 projects across 150 UK areas, and pricing starts at £249 for smaller properties.
+
+Looking for a fire risk assessment company in the North West? The same team can carry out the assessment, answer questions on the findings and handle the follow-on work, from fire door inspection to alarm testing and emergency lighting.
+
+Reliable Fire Risk Assessments North West property owners can plan around start with that combination: a proper site visit, a report written in plain English and a team that answers the phone afterwards. Practical Fire Safety Management North West support is available for landlords and employers who want the review cycle handled, and dependable Fire Risk Services North West cover the remedial work the report recommends.
+
+Looking for fire risk consultants North West wide? The same assessors can review an existing report, advise on a refurbishment or help with a portfolio that spans several local authority areas.

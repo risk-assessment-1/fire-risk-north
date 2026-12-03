@@ -1,5 +1,6 @@
 ---
 import Base from "@/layouts/Base.astro";
+import { render } from "astro:content";
 import { getListPage, getSinglePage } from "@/lib/contentParser.astro";
 import {
   getLangFromUrl,
@@ -28,6 +29,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const homepage = await getListPage("homepage", lang as string);
+const { Content } = await render(homepage[0]);
 
 const {
   hero_slider,
@@ -83,6 +85,13 @@ const testimonial = await getSinglePage(
     title="Fire Safety & Compliance Services"
   />
   <Locations locations={locations} otherLocations={otherLocations} />
+  <section class="section pt-0!">
+    <div class="container">
+      <div class="content mx-auto max-w-4xl [&>h2:first-child]:mt-0">
+        <Content />
+      </div>
+    </div>
+  </section>
   <Testimonial testimonial={testimonial[0].data} />
   {
     process && process.enable && (

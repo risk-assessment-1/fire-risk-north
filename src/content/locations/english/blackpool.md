@@ -1,6 +1,6 @@
 ---
 title: Fire Risk Assessments Blackpool
-meta_title: Fire Risk Assessments Blackpool | Assessors & Services
+meta_title: Fire Risk Assessment Blackpool | Assessors, Services & Costs
 description: Our fire risk assessment services in Blackpool provide a comprehensive, cost-effective review of fire hazards for HMOs, landlords, and commercial spaces.
 image: ../../../assets/images/locations/blackpool.jpg
 draft: false
@@ -215,7 +215,7 @@ faq_section:
         HMOs and larger commercial buildings usually need a professional assessor.
 ---
 
-The path to safeguard a building, staff, guests and tenants starts with identifying the dangers within. Risk Assessment North conducts fire risk assessments across Blackpool for business owners, landlords and property managers — a fire risk assessment inspection that identifies those dangers, who they affect and what has to change.
+The path to safeguard a building, staff, guests and tenants starts with identifying the dangers within. Risk Assessment North provides professional Fire Risk Assessment Blackpool services for business owners, landlords and property managers. Each inspection identifies those dangers, who they affect and what has to change.
 
 Whether you manage a hotel near the Promenade, a guest house off Lytham Road, an HMO in South Shore, a shop in the centre or a commercial unit at the edge of Bispham, each building is unique in its combination of ignition sources, escape routes and occupants.
 
@@ -274,6 +274,6 @@ There are several factors that affect the price.
 
 When comparing quotes for your assessment, be aware that the scope of the inspection and the competence of the assessor will influence the cost. So will the quality of the report and the relevance of the recommendations. An assessment that fails to address your issues means rework, and that adds to the cost.
 
-If you are looking for a fire risk assessor Blackpool landlords can book without long lead times, send the property details and we will confirm availability. The same team acts as a fire risk company Blackpool businesses call on for a straight answer, and as a fire risk consultant Blackpool property managers use to review an existing report and confirm its continuing validity. For year-round fire safety compliance, fire risk services Blackpool wide run from the assessment through to the door, detection and lighting work it recommends.
+Looking for a fire risk assessor in Blackpool? Send the property details and we will confirm availability without a long lead time. The same team acts as a fire risk company Blackpool businesses call on for a straight answer, and as a fire risk consultant Blackpool property managers use to review an existing report and confirm its continuing validity. For year-round fire safety compliance, fire risk services Blackpool wide run from the assessment through to the door, detection and lighting work it recommends.
 
-For the regional view, our [Risk Assessment North](/) page covers the wider service, and [Fire Risk Assessment Lancashire](/fire-risk-assessments-lancashire) sets out how the county work fits alongside it.
+For the regional view, our [Fire Risk Assessment North West](/) service covers the wider picture, and [Fire Risk Assessment Lancashire](/fire-risk-assessments-lancashire) sets out how the county work fits alongside it.

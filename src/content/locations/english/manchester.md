@@ -287,4 +287,6 @@ We start at £249 for smaller properties and quote the rest on the details. If y
 
 A fire risk assessor Manchester employers bring in before a fit-out will usually save more than the fee because the problems are designed out rather than discovered later, and fire safety compliance stays on track from day one.
 
-If you have been searching for a fire risk assessor near me or fire safety consultants near me in Greater Manchester, you have found us. If your interests extend across the region, our [Fire Risk Assessment Liverpool](/fire-risk-assessments-liverpool) page covers the other side of the North. For the full regional picture, [Risk Assessment North](/) sets out the service end to end.
+Risk Assessment North offers reliable Fire Safety Risk Assessment in Manchester for businesses, landlords and property owners. A knowledgeable Fire Risk Consultant in Manchester can review the building, explain what the law requires and set out what needs to change. If you need a professional Fire Risk Assessor in Manchester, the same team carries out the site visit and writes the report. No handover involved.
+
+If you have been searching for a fire risk assessor near me or fire safety consultants near me in Greater Manchester, you have found us. If your interests extend across the region, our [Fire Risk Assessment Liverpool](/fire-risk-assessments-liverpool) page covers the other side of the North. For the full regional picture, [Fire Risk Assessment North West](/) sets out the service end to end.
